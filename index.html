@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>DressUp Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="catalog.js" defer></script>
+    <script src="header.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>DressUp Shop</h1>
+        <nav>
+            <a href="index.html">Головна</a>
+            <a href="new.html">Новинки</a>
+            <a href="sale.html">Акції</a>
+            <a href="cart.html">Кошик (<span id="cartCount">0</span>)</a>
+            <a href="favorites.html">Обране (<span id="favCount">0</span>)</a>
+            <a href="profile.html">Профіль</a>
+            <a href="tryon.html">Примірка речей</a>
+        </nav>
+    </header>
+    <div class="container">
+        <aside>
+            <h2>Категорії</h2>
+            <button class="categoryBtn" data-category="all">
+                Всі товари
+            </button>
+            <button class="genderBtn" data-gender="male">
+                Чоловічі
+            </button>
+            <button class="genderBtn" data-gender="female">
+                Жіночі
+            </button>
+            <button class="categoryBtn" data-category="tshirt">
+                Футболки
+            </button>
+            <button class="categoryBtn" data-category="jeans">
+                Джинси
+            </button>
+            <button class="categoryBtn" data-category="blouse">
+                Блузки
+            </button>
+            <button class="categoryBtn" data-category="dress">
+                Сукні
+            </button>
+            <button class="categoryBtn" data-category="shorts">
+                Шорти
+            </button>
+            <hr>
+            <input type="text" id="search" placeholder="Пошук...">
+            <h3>Ціна до</h3>
+            <input type="range" id="maxPrice" min="0" max="5000" value="5000">
+            <p id="priceValue">
+                5000 грн
+            </p>
+        </aside>
+        <main>
+            <select id="sortProducts">
+                <option value="default">
+                    За замовчуванням
+                </option>
+                <option value="cheap">
+                    Спочатку дешеві
+                </option>
+                <option value="expensive">
+                    Спочатку дорогі
+                </option>
+
+            </select>
+            <div id="products">
+            </div>
+        </main>
+    </div>
+</body>
+
+</html>

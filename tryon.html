@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Примірка речей</title>
+    <style>
+        .tryonContainer {
+            display: flex;
+            height: 90vh;
+        }
+
+        .catalog {
+            width: 300px;
+            background: white;
+            padding: 20px;
+            overflow-y: auto;
+        }
+
+        .catalogItem {
+            border: 1px solid #ccc;
+            margin-bottom: 15px;
+            padding: 10px;
+            cursor: grab;
+        }
+
+        .catalogItem img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        .workspace {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #eee;
+        }
+
+        #preview {
+            position: relative;
+            width: 600px;
+            height: 700px;
+        }
+
+        #mannequin {
+            width: 300px;
+            position: absolute;
+            left: 150px;
+            top: 50px;
+        }
+
+        .clothes {
+            position: absolute;
+            cursor: move;
+
+            user-select: none;
+
+            -webkit-user-drag: none;
+        }
+
+        .settings {
+            width: 250px;
+            background: white;
+            padding: 20px;
+        }
+
+        .settings input {
+            width: 100%;
+            margin-bottom: 20px;
+        }
+
+        #deleteItem,
+        #saveOutfit {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+        }
+    </style>
+    <script src="tryon.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>DressUp Shop</h1>
+    </header>
+    <div class="tryonContainer">
+        <h3>Манекен</h3>
+        <div class="catalog">
+            <select id="mannequinGender">
+
+                <option value="female">
+                    Жіночий
+                </option>
+
+                <option value="male">
+                    Чоловічий
+                </option>
+
+            </select>
+            <h2>Каталог</h2>
+            <div id="catalogItems"></div>
+        </div>
+        <div class="workspace">
+            <div id="preview">
+                <img src="img/mannequin.png" id="mannequin">
+            </div>
+        </div>
+        <div class="settings">
+            <h2>Налаштування</h2>
+
+            <p>Ширина:
+                <span id="widthValue"></span>
+            </p>
+
+            <input type="range" id="widthRange" min="50" max="400" value="150">
+
+            <p>Висота:
+                <span id="heightValue"></span>
+            </p>
+
+            <input type="range" id="heightRange" min="50" max="500" value="150">
+
+            <button id="deleteItem">
+                Видалити
+            </button>
+            <button id="saveOutfit">
+                Зберегти образ
+            </button>
+            <div id="savedOutfits"></div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Профіль</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="profile.js" defer></script>
+    <script src="header.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Мій профіль</h1>
+        <nav>
+            <a href="index.html">Головна</a>
+            <a href="new.html">Новинки</a>
+            <a href="sale.html">Акції</a>
+            <a href="cart.html">Кошик (<span id="cartCount">0</span>)</a>
+            <a href="favorites.html">Обране (<span id="favCount">0</span>)</a>
+            <a href="profile.html">Профіль</a>
+            <a href="tryon.html">Примірка речей</a>
+        </nav>
+    </header>
+
+    <div class="profileContainer">
+        <form id="profileForm">
+            <label>Ім'я</label>
+            <input type="text" id="name">
+
+            <label>Зріст (см)</label>
+            <input type="number" id="height">
+
+            <label>Вага (кг)</label>
+            <input type="number" id="weight">
+
+            <label>Стать</label>
+
+            <select id="gender">
+                <option value="female">Жіноча</option>
+                <option value="male">Чоловіча</option>
+            </select>
+
+            <button type="submit">
+                Зберегти
+            </button>
+        </form>
+        <p id="message"></p>
+    </div>
+</body>
+</html>

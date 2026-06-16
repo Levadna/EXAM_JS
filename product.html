@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Товар</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="product.js" defer></script>
+    <script src="header.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>DressUp Shop</h1>
+        <nav>
+            <a href="index.html">Головна</a>
+            <a href="new.html">Новинки</a>
+            <a href="sale.html">Акції</a>
+            <a href="cart.html">Кошик (<span id="cartCount">0</span>)</a>
+            <a href="favorites.html">Обране (<span id="favCount">0</span>)</a>
+            <a href="profile.html">Профіль</a>
+            <a href="tryon.html">Примірка речей</a>
+        </nav>
+    </header>
+    <div id="productPage">
+        <div id="productImage">
+        </div>
+        <div id="productInfo">
+            <h2 id="title"></h2>
+            <div id="rating"></div>
+            <p id="price"></p>
+            <p id="description"></p>
+            <hr>
+            <h3>Колір</h3>
+            <select id="colorSelect"></select>
+            <h3>Розмір</h3>
+            <select id="size">
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+                <option>XL</option>
+            </select>
+
+            <h3>Кількість</h3>
+            <input type="number" id="qty" min="1" value="1">
+            <button id="addToCart">
+                Додати в кошик
+            </button>
+
+            <button id="tryOnBtn">
+                Приміряти
+            </button>
+
+            <button id="printBtn">
+                Створити принт
+            </button>
+
+            <button id="favoriteBtn" disabled>
+                ❤️ В обране
+            </button>
+
+            <h3>Відгуки</h3>
+            <textarea id="reviewText" placeholder="Напишіть відгук..."></textarea>
+
+            <label>Оцінка</label>
+            <select id="reviewRating">
+                <option value="5">5</option>
+                <option value="4">4</option>
+                <option value="3">3</option>
+                <option value="2">2</option>
+                <option value="1">1</option>
+            </select>
+
+            <button id="sendReview">
+                Додати
+            </button>
+
+            <div id="reviews"></div>
+        </div>
+        <div id="reviews">
+        </div>
+    </div>
+</body>
+</html>

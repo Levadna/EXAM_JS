@@ -1,0 +1,176 @@
+[
+    {
+    "id":1,
+    "gender":"female",
+    "title":"Жіноча футболка",
+    "isNew":true,
+    "price":899,
+    "colors":
+    [
+        {
+            "name":"біла",
+            "image":"img/shirt.png"
+        },
+
+        {
+            "name":"чорна",
+            "image":"img/shirt1.png"
+        },
+
+        {
+            "name":"голуба",
+            "image":"img/shirt2.png"
+        }
+    ],
+    "category":"tshirt",
+    "image":"img/shirt.png",
+    "description":"Стильна oversize футболка зі 100% бавовни."
+    },
+
+    {
+        "id":2,
+        "gender":"female",
+        "title":"Чорні джинси",
+        "isNew":true,
+        "price":1499,
+        "colors":
+    [
+        {
+            "name":"сині",
+            "image":"img/jeans1.webp"
+        }
+    ],
+        "category":"jeans",
+        "image":"img/jeans1.webp"
+    },
+
+    {
+        "id":3,
+        "gender":"female",
+        "title":"Жіноча блузка",
+        "price":1199,
+        "colors":
+    [
+        {
+            "name":"біла",
+            "image":"img/blouse1.png"
+        }
+    ],
+        "category":"blouse",
+        "image":"img/blouse1.png"
+    },
+
+    {
+        "id":4,
+        "gender":"female",
+        "title":"Літня сукня",
+        "price":1899,
+        "oldPrice":2499,
+        "sale":true,
+        "colors":
+    [
+        {
+            "name":"рожева",
+            "image":"img/dress1.png"
+        }
+    ],
+        "category":"dress",
+        "image":"img/dress1.png"
+    },
+
+    {
+    "id":5,
+    "gender":"male",
+    "title":"Чоловіча футболка",
+    "price":999,
+    "colors":
+    [
+        {
+            "name":"чорна",
+            "image":"img/m_shirt.png"
+        },
+
+        {
+            "name":"біла",
+            "image":"img/m_shirt1.png"
+        },
+
+        {
+            "name":"сіра",
+            "image":"img/m_shirt2.png"
+        }
+    ],
+    "category":"tshirt",
+    "image":"img/m_shirt.png"
+    },
+
+    {
+    "id":6,
+    "gender":"male",
+    "title":"Чоловічі джинси",
+    "price":1599,
+    "oldPrice":2200,
+    "sale":true,
+    "colors":
+    [
+        {
+            "name":"чорні",
+            "image":"img/m_jeans.png"
+        },
+
+        {
+            "name":"блакитні",
+            "image":"img/m_jeans1.png"
+        }
+    ],
+    "category":"jeans",
+    "image":"img/m_jeans.png"
+    },
+
+    {
+    "id":7,
+    "gender":"female",
+    "title":"Жіночі шорти",
+    "price":499,
+    "colors":
+    [
+        {
+            "name":"білі",
+            "image":"img/shorts.png"
+        },
+
+        {
+            "name":"блакитні",
+            "image":"img/shorts1.png"
+        },
+
+        {
+            "name":"чорні",
+            "image":"img/shorts2.png"
+        }
+    ],
+    "category":"shorts",
+    "image":"img/shorts.png"
+    },
+
+    {
+    "id":8,
+    "gender":"male",
+    "title":"Чоловічі шорти",
+    "price":699,
+    "colors":
+    [
+        {
+            "name":"блакитні",
+            "image":"img/shorts_1.png"
+        },
+
+        {
+            "name":"чорні",
+            "image":"img/shorts_2.png"
+        }
+    ],
+    "category":"shorts",
+    "image":"img/shorts_1.png"
+    }
+]

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Конструктор принтів</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .printContainer {
+            display: flex;
+            height: 90vh;
+        }
+        .shirtArea {
+            flex: 1;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: white;
+        }
+        #shirt {
+            width: 700px;
+        }
+        .print {
+            position: absolute;
+            width: 80px;
+            cursor: move;
+        }
+        .catalog {
+            width: 250px;
+            background: white;
+            padding: 20px;
+        }
+        .catalog img {
+            width: 100%;
+            margin-bottom: 10px;
+            cursor: grab;
+        }
+    </style>
+    <script src="prints.js" defer></script>
+    <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+</head>
+<body>
+    <h1>Створення принта</h1>
+    <div class="printContainer">
+        <div class="shirtArea" id="shirtArea">
+            <img id="shirt" src="">
+        </div>
+
+        <div class="catalog">
+            <label>
+                Ширина
+            </label>
+            <input type="range" id="widthRange" min="20" max="300" value="80">
+            <label>
+                Висота
+            </label>
+            <input type="range" id="heightRange" min="20" max="300" value="80">
+            <h2>Принти</h2>
+            <img class="printItem" src="prints/print1.png">
+            <img class="printItem" src="prints/print2.png">
+            <img class="printItem" src="prints/print3.png">
+            <button id="saveDesign">
+                Додати в кошик
+            </button>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Кошик</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="cart.js" defer></script>
+    <script src="header.js" defer></script>
+</head>
+<body>
+<header>
+    <h1>Кошик</h1>
+    <nav>
+        <a href="index.html">Головна</a>
+        <a href="new.html">Новинки</a>
+        <a href="sale.html">Акції</a>
+        <a href="cart.html">Кошик (<span id="cartCount">0</span>)</a>
+        <a href="favorites.html">Обране (<span id="favCount">0</span>)</a>
+        <a href="profile.html">Профіль</a>
+        <a href="tryon.html">Примірка речей</a>
+    </nav>
+</header>
+    <div id="cartContainer">
+    <div id="cartItems">
+    </div>
+    <h2>
+        Загальна сума:
+        <span id="total">0</span>
+        грн
+    </h2>
+    <button id="clearCart">
+        Очистити кошик
+    </button>
+</div>
+</body>
+</html>
